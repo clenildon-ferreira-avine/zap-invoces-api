@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "py6V0205IXo=",
+  "success": true,
+  "projectFilePath": "D:\\Development\\n8n\\zap-invoice-api\\zap-order-api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\AV80091\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\AV80091\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.2\\microsoft.extensions.logging.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\AV80091\\.nuget\\packages\\mysqlconnector\\2.4.0\\mysqlconnector.2.4.0.nupkg.sha512"
+  ],
+  "logs": []
+}

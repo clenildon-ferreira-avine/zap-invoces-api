@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "zap_invoice_api.Features.OrderMonitor.Controllers.OrderMonitorController",
+    "Method": "Run",
+    "RelativePath": "api/OrderMonitor/run",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "zap_invoice_api.Features.OrderMonitor.OrderMonitorRequest",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
